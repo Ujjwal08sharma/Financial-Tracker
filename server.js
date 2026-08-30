@@ -3,12 +3,12 @@ import dotenv from "dotenv";
 import cors from "cors";
 import connectDB from "./config/db.js";
 import authRoutes from "./routes/authRoutes.js";
-import transactionRoutes from "./routes/transactionRoutes.js";
-import habitRoutes from "./routes/habitRoutes.js";
-import goalRoutes from "./routes/goalRoutes.js";
+import transactionRoutes from "./routes/TransactionRoutes.js";
+import habitRoutes from "./routes/HabitRoutes.js";
+import goalRoutes from "./routes/GoalRoutes.js";
 import adminRoutes from "./routes/adminRoutes.js";
 
-dotenv.config(); // .env file se secret values load karo
+dotenv.config(); 
 connectDB(); // MongoDB se connect karo
 
 const app = express();

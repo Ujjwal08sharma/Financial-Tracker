@@ -4,7 +4,7 @@ import {
   getHabits,
   completeHabit,
   deleteHabit,
-} from "../controllers/habitController.js";
+} from "../controllers/HabitController.js";
 import { protect } from "../middleware/authMiddleware.js";
 
 const router = express.Router();

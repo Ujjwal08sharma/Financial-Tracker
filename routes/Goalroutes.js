@@ -4,7 +4,7 @@ import {
   getGoals,
   updateGoalProgress,
   deleteGoal,
-} from "../controllers/goalController.js";
+} from "../controllers/GoalController.js";
 import { protect } from "../middleware/authMiddleware.js";
 
 const router = express.Router();

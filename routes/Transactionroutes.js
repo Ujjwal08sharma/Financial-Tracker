@@ -4,7 +4,7 @@ import {
   getTransactions,
   deleteTransaction,
   getSummary,
-} from "../controllers/transactionController.js";
+} from "../controllers/TransactionController.js";
 import { protect } from "../middleware/authMiddleware.js";
 
 const router = express.Router();
