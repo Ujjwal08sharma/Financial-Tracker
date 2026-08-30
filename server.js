@@ -3,9 +3,9 @@ import dotenv from "dotenv";
 import cors from "cors";
 import connectDB from "./config/db.js";
 import authRoutes from "./routes/authRoutes.js";
-import transactionRoutes from "./routes/TransactionRoutes.js";
-import habitRoutes from "./routes/HabitRoutes.js";
-import goalRoutes from "./routes/GoalRoutes.js";
+import transactionRoutes from "./routes/Transactionroutes.js";
+import habitRoutes from "./routes/Habitroutes.js";
+import goalRoutes from "./routes/Goalroutes.js";
 import adminRoutes from "./routes/adminRoutes.js";
 
 dotenv.config(); 
